@@ -1,4 +1,3 @@
-# Treemap Data Organization
 
 All treemap data much follow this organization:
 
@@ -28,3 +27,13 @@ It should have the following tasks:
 ## Github Releases
 
  - Releases should have a timestamp as the method by which they are released. `YYYY-MM-DD-repo_name.sql`
+
+
+- [ ] Description for Product
+- [ ] Image for product
+- [ ] Readme for download
+- [ ] Backup new sql to s3
+- [ ] Price things based on time spent
+- [ ] Examples to be used
+- [ ] Test importing into PSQL 9.0, 9.1, 9.2, 9.3, 9.4
+  - [ ] Make sure queries work correctly
