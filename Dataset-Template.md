@@ -29,6 +29,8 @@ It should have the following tasks:
  - Releases should have a timestamp as the method by which they are released. `YYYY-MM-DD-repo_name.sql`
 
 
+## Template
+
 - [ ] Description for Product
 - [ ] Image for product
 - [ ] Readme for download
